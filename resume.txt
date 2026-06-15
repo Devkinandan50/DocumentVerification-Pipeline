@@ -1,3 +1,5 @@
 Built Airflow-orchestrated document verification pipeline automating approve/reject decisions for address update requests with full rule-level audit trail
 Achieved X% decision accuracy on 250 synthetic PoA cases with <Y% false-approve rate and median processing time of Z seconds
 Implemented policy-as-code rules engine (10 UIDAI-style checks) with pincode validation, fuzzy name/address matching, and duplicate document fraud detection
+try to particapate in Uidai hackton 2026
+Future UIDAI hackathon (2027 or similar)
